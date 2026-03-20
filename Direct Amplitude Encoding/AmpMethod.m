@@ -80,7 +80,7 @@ title('Original Image');
 subplot(1, 2, 2);
 imshow(New_Image);
 title('Reconstructed Image');
-
+audiowrite("createdAudio.wav",Created_SoundI,25000)
 %{
 %Example S-I-S
 Original_Sound = audioread("../Audio/Audio.wav");
