@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Image to Audio</title>
+  <link rel="stylesheet" href="../static/style.css">
+</head>
+<body>
+
+  <h1>Image to Audio (Spectrogram Player)</h1>
+
+  <p>Add an Image here</p>
+
+  <div id="topRow">
+    <div id="dropZone">
+      <input type="file" id="fileInput" accept="image/*" hidden>
+      <p>Drop Here or click to browse</p>
+    </div>
+    <div id="previewBox">
+      <img id="previewImg" src="" alt="">
+    </div>
+  </div>
+
+  <div id="convertWrap">
+    <button id="convertBtn">Convert</button>
+  </div>
+
+  <div id="audioBox">
+    <audio id="audioEl" controls></audio>
+    <a id="downloadBtn" download="output.wav">Download</a>
+  </div>
+
+  <div id="spectrogramBox">
+    <img id="spectrogramImg" src="" alt="">
+  </div>
+
+  <script src="../static/script.js"></script>
+</body>
+</html>

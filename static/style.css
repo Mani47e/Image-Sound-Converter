@@ -1,0 +1,136 @@
+body {
+  font-family: sans-serif;
+  padding: 40px;
+  max-width: 800px;
+  margin: 0 auto;
+  background: #f0f4ff;
+}
+
+h1 {
+  color: #3a3af4;
+  margin-bottom: 8px;
+}
+
+p {
+  color: #555;
+  margin-bottom: 12px;
+}
+
+#topRow {
+  display: flex;
+  gap: 20px;
+  align-items: stretch;
+  margin-bottom: 30px;
+}
+
+#dropZone {
+  border: 2.5px dashed #3a3af4;
+  background: #ffffff;
+  height: 280px;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+#dropZone:hover,
+#dropZone.drag-over {
+  background: #e8eaff;
+  border-color: #2020d0;
+}
+
+#dropZone p {
+  color: #3a3af4;
+  font-size: 1rem;
+  margin: 0;
+}
+
+#previewBox {
+  border: 2px solid #3a3af4;
+  flex: 1;
+  height: 280px;
+  background: #ffffff;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#previewImg {
+  max-width: 100%;
+  max-height: 270px;
+  border-radius: 6px;
+  display: none;
+}
+
+#convertWrap {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 24px;
+}
+
+#convertBtn {
+  background: #3a3af4;
+  color: white;
+  border: none;
+  padding: 14px 60px;
+  font-size: 1.1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  letter-spacing: 0.05em;
+}
+
+#convertBtn:hover {
+  background: #2020d0;
+}
+
+#convertBtn:disabled {
+  background: #aaa;
+  cursor: not-allowed;
+}
+
+#audioBox {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 30px;
+}
+
+audio {
+  flex: 1;
+}
+
+#downloadBtn {
+  background: #3a3af4;
+  color: white;
+  text-decoration: none;
+  padding: 8px 20px;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  white-space: nowrap;
+  display: none;
+}
+
+#downloadBtn:hover {
+  background: #2020d0;
+}
+
+#spectrogramBox {
+  border: 2px solid #3a3af4;
+  width: 100%;
+  min-height: 150px;
+  background: #ffffff;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#spectrogramImg {
+  max-width: 100%;
+  border-radius: 6px;
+  display: none;
+}
